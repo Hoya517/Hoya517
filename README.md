@@ -31,9 +31,10 @@
 
 | 프로젝트 | 설명 | 기술 스택 |
 |---|---|---|
+| [404 Not Found](https://github.com/prgrms-be-adv-devcourse/beadv5_5_404_Not_Found_BE) | 프로그래머스 K-Digital Training · MSA 기반 이커머스 주문·결제 플랫폼 | Java, Spring Boot, Kafka, Kubernetes |
 | [MBTKids](https://github.com/ii-nara/MBTKids) | 자녀 성향 파악 및 콘텐츠 추천 서비스 · **종합프로젝트 최우수상** | Java, Spring Boot, AWS, MySQL |
 | [GATE-BackEnd](https://github.com/fourThePet/GATE-BackEnd) | 강아지 동반 가능 시설 공유 플랫폼 | Java, Spring Boot, MySQL |
-| [java-lms](https://github.com/Hoya517/java-lms) | NEXTSTEP TDD·클린코드 학습 관리 시스템 미션 | Java |
+| [java-lms]([https://github.com/Hoya517/java-lms](https://github.com/Hoya517/java-lms/tree/hoya517)) | NEXTSTEP TDD·클린코드 학습 관리 시스템 미션 | Java |
 
 <br>
 
